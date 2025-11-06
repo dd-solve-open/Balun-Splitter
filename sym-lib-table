@@ -1,0 +1,6 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Graphics")(type "KiCad")(uri "${KICAD_USER_TEMPLATE_DIR}/D+D_solutions/Symbols_Footprints/Symbols/fpdaleo_graphics.kicad_sym")(options "")(descr "Graphics, logo, texts variables"))
+  (lib (name "DD Solutions")(type "KiCad")(uri "${KICAD_USER_TEMPLATE_DIR}/D+D Solve Labs/Symbols_Footprints/Symbols/DD_Graphics.kicad_sym")(options "")(descr ""))
+  (lib (name "Balun")(type "KiCad")(uri "${KIPRJMOD}/Symbols_Footprints/Symbols/Balun.kicad_sym")(options "")(descr ""))
+)
