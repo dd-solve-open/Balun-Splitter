@@ -17,7 +17,7 @@
     },
     "selection_filter": {
       "dimensions": false,
-      "footprints": true,
+      "footprints": false,
       "graphics": true,
       "keepouts": false,
       "lockedItems": false,
@@ -25,7 +25,7 @@
       "pads": false,
       "text": false,
       "tracks": true,
-      "vias": false,
+      "vias": true,
       "zones": false
     },
     "visible_items": [
@@ -48,7 +48,7 @@
       "conflict_shadows",
       "shapes"
     ],
-    "visible_layers": "00000000_00000000_0ff8ffe5_ffffffff",
+    "visible_layers": "00000000_00000000_0ff8ffe5_ffffffab",
     "zone_display_mode": 0
   },
   "git": {
@@ -122,15 +122,15 @@
   },
   "schematic": {
     "selection_filter": {
-      "graphics": false,
-      "images": false,
-      "labels": false,
+      "graphics": true,
+      "images": true,
+      "labels": true,
       "lockedItems": false,
-      "otherItems": false,
-      "pins": false,
-      "symbols": false,
+      "otherItems": true,
+      "pins": true,
+      "symbols": true,
       "text": true,
-      "wires": false
+      "wires": true
     }
   }
 }
