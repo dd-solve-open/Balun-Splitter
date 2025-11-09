@@ -1,6 +1,6 @@
 (fp_lib_table
   (version 7)
-  (lib (name "fpdaleo graphics footprint")(type "KiCad")(uri "${KICAD_USER_TEMPLATE_DIR}/D+D_solutions/Symbols_Footprints/Footprints/graphics/fpdaleo_graphics.pretty")(options "")(descr "fpdaleo graphics footprint library"))
+  (lib (name "fpdaleo graphics footprint")(type "KiCad")(uri "N:/Progetti/DD_Tiny_Developments/Symbols_Footprints/Footprints/graphics/fpdaleo_graphics.pretty")(options "")(descr "fpdaleo graphics footprint library"))
   (lib (name "D+D Solve Labs footprints")(type "KiCad")(uri "${KICAD_USER_TEMPLATE_DIR}/D+D Solve Labs/Symbols_Footprints/Footprints/graphics")(options "")(descr ""))
   (lib (name "TC4-1T")(type "KiCad")(uri "${KIPRJMOD}/Symbols_Footprints/Footprints/TC4-1T.pretty")(options "")(descr ""))
 )

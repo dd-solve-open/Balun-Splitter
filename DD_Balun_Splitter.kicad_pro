@@ -616,7 +616,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "Fabrication_Outputs/DXF/",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",
@@ -777,7 +777,8 @@
     ]
   ],
   "text_variables": {
-    "BOARD": "Balun-Splitter",
+    "BOARD1": "Balun",
+    "BOARD2": "Splitter",
     "COMPANY": "D+D Solve Labs",
     "EMAIL": "info@dd-solve.com",
     "E_DESIGNER": "Francesco Paolo D'Aleo",
@@ -785,6 +786,7 @@
     "M_DESIGNER": "Andrea Di Chele",
     "PROJECT": "RF-Kit2",
     "REVISION": "A",
-    "VERSION": "V1.0"
+    "VERSION": "V1.0",
+    "WEB": "dd-solve.com"
   }
 }
