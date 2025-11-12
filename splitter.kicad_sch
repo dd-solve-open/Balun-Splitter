@@ -400,15 +400,70 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "2Z_{0}/3"
+		(exclude_from_sim no)
+		(at 137.414 110.998 0)
+		(effects
+			(font
+				(face "Satoshi Medium")
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "5a3c67d6-d812-4c4a-abdb-577f841ea31d")
+	)
+	(text "Z_{0}/3"
+		(exclude_from_sim no)
+		(at 135.636 102.108 0)
+		(effects
+			(font
+				(face "Satoshi Medium")
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "630ed804-97c2-433c-93e3-8fce61887a00")
+	)
+	(text "Z_{0}/3 + Z_{0}"
+		(exclude_from_sim no)
+		(at 149.606 105.41 0)
+		(effects
+			(font
+				(face "Satoshi Medium")
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "78fd52ca-53ff-4560-8efe-29b8e207ec29")
+	)
+	(text "Z_{0}/3 + Z_{0}"
+		(exclude_from_sim no)
+		(at 150.114 92.456 0)
+		(effects
+			(font
+				(face "Satoshi Medium")
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "9dbe387e-9b89-41bc-985b-4ef8a84f98a0")
+	)
+	(text "Z_{0}"
+		(exclude_from_sim no)
+		(at 127.762 103.886 0)
+		(effects
+			(font
+				(face "Satoshi Medium")
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "b09db0c9-2923-4c3c-b546-c771b26df5c7")
+	)
 	(junction
-		(at 144.78 99.06)
+		(at 142.24 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c7ee0d33-261d-4faf-8eee-2278fed08595")
 	)
 	(wire
 		(pts
-			(xy 144.78 99.06) (xy 144.78 101.6)
+			(xy 142.24 99.06) (xy 142.24 101.6)
 		)
 		(stroke
 			(width 0)
@@ -418,7 +473,7 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 96.52) (xy 144.78 99.06)
+			(xy 142.24 96.52) (xy 142.24 99.06)
 		)
 		(stroke
 			(width 0)
@@ -466,6 +521,27 @@
 		)
 		(uuid "413a2d52-4b1b-4e07-ba3e-7d9095be89f9")
 	)
+	(polyline
+		(pts
+			(xy 140.462 112.268) (xy 140.97 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51c78d21-4da7-4ddd-8437-3d31ec9ab34c")
+	)
+	(polyline
+		(pts
+			(xy 130.302 84.582) (xy 130.302 115.824)
+		)
+		(stroke
+			(width 0)
+			(type dash)
+			(color 132 132 132 1)
+		)
+		(uuid "5405a1ff-4bcf-4dcd-934d-60383ad7fc04")
+	)
 	(wire
 		(pts
 			(xy 161.29 92.71) (xy 161.29 96.52)
@@ -475,6 +551,16 @@
 			(type default)
 		)
 		(uuid "55d9ac21-3d17-4464-bb40-cdba9b7ee4a1")
+	)
+	(polyline
+		(pts
+			(xy 140.97 111.76) (xy 140.462 111.252)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58ffdb83-5cbc-42df-950d-c101f8f7bb96")
 	)
 	(wire
 		(pts
@@ -488,13 +574,33 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 99.06) (xy 144.78 99.06)
+			(xy 139.7 99.06) (xy 142.24 99.06)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "687b4a69-51b9-4daf-af24-7f351968fe91")
+	)
+	(polyline
+		(pts
+			(xy 129.794 103.886) (xy 129.794 104.902)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "722c15cf-ce4b-45ec-9ec9-0b7908c00ba8")
+	)
+	(polyline
+		(pts
+			(xy 129.794 104.902) (xy 130.302 104.394)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77bd2d11-4c35-46c4-bb21-f6cd7f8fd26e")
 	)
 	(wire
 		(pts
@@ -508,6 +614,26 @@
 	)
 	(wire
 		(pts
+			(xy 142.24 96.52) (xy 144.78 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "83d79f3d-3ca5-4f8f-9a9a-b32c87850a23")
+	)
+	(polyline
+		(pts
+			(xy 137.668 111.76) (xy 140.97 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86ba4018-5233-44c9-a7c6-3cfa67cb14d1")
+	)
+	(wire
+		(pts
 			(xy 161.29 101.6) (xy 161.29 105.41)
 		)
 		(stroke
@@ -515,6 +641,16 @@
 			(type default)
 		)
 		(uuid "a0f3da30-997a-4a90-a132-eb9285c69121")
+	)
+	(polyline
+		(pts
+			(xy 140.462 111.252) (xy 140.462 112.268)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5086f16-3457-4dde-9b52-da931f868c5f")
 	)
 	(wire
 		(pts
@@ -525,6 +661,47 @@
 			(type default)
 		)
 		(uuid "ca6bb3be-21ca-4ccf-9258-892b23cc5503")
+	)
+	(wire
+		(pts
+			(xy 142.24 101.6) (xy 144.78 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7f4d05f-cd86-40f6-8f57-15afadb3e93d")
+	)
+	(polyline
+		(pts
+			(xy 141.224 84.328) (xy 141.224 115.57)
+		)
+		(stroke
+			(width 0)
+			(type dash)
+			(color 132 132 132 1)
+		)
+		(uuid "f14ad352-52e6-4e1c-90b2-c6523def9cca")
+	)
+	(polyline
+		(pts
+			(xy 127 104.394) (xy 130.302 104.394)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f57d506a-b7ad-4d21-bc25-edbee9960c0c")
+	)
+	(polyline
+		(pts
+			(xy 130.302 104.394) (xy 129.794 103.886)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f59cfd43-b69f-4d4d-b469-a0d291fa4d4a")
 	)
 	(label "SPL1"
 		(at 153.67 96.52 0)

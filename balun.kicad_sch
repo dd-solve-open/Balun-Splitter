@@ -3604,6 +3604,26 @@
 			(embedded_fonts no)
 		)
 	)
+	(text_box "V_{DF}=N·V_{AC}\n\nI_{DF}=I_{AC}/N\n\nZ_{OUT}=N²Z_{IN}"
+		(exclude_from_sim no)
+		(at 139.192 84.582 0)
+		(size 14.986 14.224)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Satoshi Medium")
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "6d8c80ed-f14a-4013-a4ac-8fc7f1f72b8b")
+	)
 	(wire
 		(pts
 			(xy 152.4 107.95) (xy 154.94 107.95)
