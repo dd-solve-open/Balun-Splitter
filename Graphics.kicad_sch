@@ -5,7 +5,7 @@
 	(uuid "4da426c2-96cc-40fc-8646-e542d89d1edb")
 	(paper "A4")
 	(title_block
-		(title "${PROJECT} - ${BOARD} - ${SHEETPATH} - ${VERSION}")
+		(title "${PROJECT} - ${BOARD1} - ${BOARD2} -${SHEETPATH} - ${VERSION}")
 		(date "2024-08-03")
 		(rev "${REVISION}")
 		(company "${COMPANY}")
