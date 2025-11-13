@@ -6,13 +6,18 @@ to excite differential and common mode on the differential pairs.
 <img src="Docs/readme_image.jpg" width="500" alt="Readme" />
 
 ### Stackup
-- Top Layer       --**Cu**       Thickness   1 oz (35µm)
-- Dielectric      -- **Prepreg** Thickness   0.21040 mm  eps<sub>r</sub> = 4.4
-- Inner Layer L2  -- **Cu**      Thickness   0.5 oz (15.2 µm)
-- Dielectric      -- **Core**    Thickness   0.21040 mm  eps<sub>r</sub> = 4.6
-- Inner Layer L3  -- **Cu**      Thickness   0.5 oz (15.2 µm)
-- Dielectric      -- **Prepreg** Thickness   0.21040 mm  eps<sub>r</sub> = 4.4
-- Bottom Layer    -- **Cu**      Thickness   1 oz (35µm)
+
+
+| **Layer**        |     **Material**     | Thickness [oz] / [µm]|ε<sub>r</sub>|
+|--------------------|--------------------|---|--|
+| **Top**          | Copper |1 / 35||
+| **Dielectric**       | Prepreg|210.40|4.4|
+| **Inner Layer L2**  | Copper |0.5 / 15.2||
+| **Dielectric**       | Core |1065|4.6|
+| **Inner Layer L3**  | Copper |0.5 / 15.2||
+| **Dielectric**       | Prepreg|210.40|4.4|
+| **Bottom**          | Copper |1 / 35|
+
 
 The microstrip impedance Z<sub>0</sub> is designed for the value of 50 Ohm, therefore a nominal width of 0.37 mm,</br> 
 accounting for the total manufacturing etching of 30 µm the compensated line will be 0.4 mm.
