@@ -3,7 +3,7 @@
 These boards are intended to be used with the [RF-Toolkit](https://github.com/dd-solve/RF-Toolkit) </br>
 to excite differential and common mode on the differential pairs.
 
-<img src="Docs/readme_image.jpg" width="500" alt="Readme" />
+<img src="readme_images/readme_image.jpg" width="500" alt="Readme" />
 
 ### Stackup
 
