@@ -29,3 +29,28 @@ The splitter is a resistive one, each branch has a resistance of Z<sub>0</sub>/3
 ### Balun Design
 
 The used balun is a TC4-1T 1:4 (N²=4) with a bandwidth of 0.5 to 300 MHz. </br>
+
+## Design Files Provided
+
+This repository provides fabrication-ready outputs only:
+- Schematic (PDF)
+- Gerber and drill files
+- Pick-and-place / position files
+- Bill of Materials (BOM)
+- CAD files
+
+Editable KiCad source files are not included.
+
+## License
+
+This project is licensed under the MIT License – see the [LICENSE](MIT_License.txt) file for details.
+
+The license applies to all schematic designs, PCB layouts, and documentation
+contained in this repository.
+
+The license applies to all KiCad schematic files, PCB layouts, and related
+documentation in this repository.
+
+© 2025 <D+D Solve Labs> </br>
+Licensed under the MIT License
+
