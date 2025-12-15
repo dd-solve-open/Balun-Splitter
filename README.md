@@ -45,12 +45,9 @@ Editable KiCad source files are not included.
 
 This project is licensed under the MIT License – see the [LICENSE](MIT_License.txt) file for details.
 
-The license applies to all schematic designs, PCB layouts, and documentation
-contained in this repository.
-
 The license applies to all KiCad schematic files, PCB layouts, and related
 documentation in this repository.
 
-© 2025 <D+D Solve Labs> </br>
+© 2025 D+D Solve Labs </br>
 Licensed under the MIT License
 
