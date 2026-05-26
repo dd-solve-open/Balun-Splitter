@@ -3,3 +3,6 @@
 /Project_editing_Files
 /DOC/dd_solve_labs.css
 /DOC/Documentation.md
+*.raw
+*.log
+*.net
