@@ -39,10 +39,13 @@ def S_to_T(S11, S12, S21, S22, Z0=50):
     T[:,1,1] = D
     return T
 
-def enclosure_removal(Tmeas, Tenc):
+def enclosure_removal(Tmeas, Tenc, side="single"):
     #* VNA → enclosure → DUT → enclosure → VNA
     Tenc_inv = np.linalg.inv(Tenc)
-    return  Tenc_inv @ Tmeas @ Tenc_inv
+    if side== "single":
+        return Tenc_inv @ Tmeas
+    elif side == "both": 
+        return  Tenc_inv @ Tmeas @ Tenc_inv
 
 def T_to_S(T, Z0=50):
 

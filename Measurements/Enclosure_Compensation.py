@@ -10,13 +10,15 @@ def S_param(data, r,i):
     S = S_real +1j*S_imag
     return S 
 
-def enclosure_removal(Tmeas, Tenc):
+def enclosure_removal(Tmeas, Tenc, side="single"):
     #* VNA → enclosure → DUT → enclosure → VNA
     Tenc_inv = np.linalg.inv(Tenc)
-    
-    return  Tenc_inv @ Tmeas @ Tenc_inv
+    if side== "single":
+        return Tenc_inv @ Tmeas
+    elif side == "both": 
+        return  Tenc_inv @ Tmeas @ Tenc_inv
 
-def compensate(folder_meas, folder_enc, file_data12, file_data21, file_enc):
+def compensate(folder_meas, folder_enc, file_data12, file_data21, file_enc, side):
 
     data1 = np.loadtxt(f"{folder_meas}{file_data12}")
     data2 = np.loadtxt(f"{folder_meas}{file_data21}")
@@ -41,12 +43,23 @@ def compensate(folder_meas, folder_enc, file_data12, file_data21, file_enc):
     Tenc = S_to_T(S11_enc, S12_enc, S21_enc, S22_enc)
 
     #* Compensation
-    Tdut = enclosure_removal(Tmeas, Tenc)
+    Tdut = enclosure_removal(Tmeas, Tenc, side)
     #* Convert to S-Matrix
     S11c, S12c, S21c, S22c = T_to_S(Tdut)
     return freq, S11c, S12c, S21c, S22c
 
+def s11_to_tdr(S11, window=True):
 
+    N = len(S11)
+
+    if window:
+        S11 = S11 * np.hanning(N)
+
+    tdr = np.fft.ifft(S11)
+
+    tdr = np.fft.fftshift(tdr)
+
+    return tdr
 
 
 if __name__=="__main__":
