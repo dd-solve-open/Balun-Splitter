@@ -10,7 +10,7 @@ def S_param(data, r,i):
 
 print(os.getcwd())
 folder=f"{os.getcwd()}/Measurements/Splitter/"
-filename = "branch_up.s2p"
+filename = "S11_S21_dw.s2p"
 
 data = np.loadtxt(f"{folder}{filename}")
 
