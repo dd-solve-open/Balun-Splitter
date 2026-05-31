@@ -2,7 +2,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 import os
 
-from Enclosure_Compensation import *
+from Measurements.Scripts.Enclosure_Compensation import *
 
 folder=f"{os.getcwd()}/Measurements/Splitter/"
 folder_enc=f"{os.getcwd()}/Measurements/Enclosure/"
