@@ -9,7 +9,7 @@
    id="svg1"
    sodipodi:docname="Ze_Zo_meas.svg"
    inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
-   inkscape:export-filename="Zo_meas.png"
+   inkscape:export-filename="Ze_meas.png"
    inkscape:export-xdpi="96"
    inkscape:export-ydpi="96"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
@@ -27,15 +27,16 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="mm"
      inkscape:zoom="1.0396254"
-     inkscape:cx="455.4525"
-     inkscape:cy="693.03807"
+     inkscape:cx="298.66527"
+     inkscape:cy="567.03116"
      inkscape:window-width="2560"
      inkscape:window-height="1369"
      inkscape:window-x="2552"
      inkscape:window-y="-8"
      inkscape:window-maximized="1"
      inkscape:current-layer="svg1"
-     inkscape:export-bgcolor="#ffffff00" />
+     inkscape:export-bgcolor="#ffffff00"
+     showgrid="false" />
   <defs
      id="defs1" />
   <rect
@@ -116,7 +117,7 @@
            style="stroke-width:0.8"
            x="43.807003"
            y="89.074547"
-           dy="0 1.5269914">Z<tspan
+           dy="0 0 1.5269914">2Z<tspan
    style="font-size:4.23333px"
    id="tspan10-8">0</tspan></tspan></text>
       <text
@@ -501,7 +502,7 @@
          x="43.807003"
          y="89.074547"
          id="text3-01-3"
-         inkscape:label="Zin"><tspan
+         inkscape:label="Z0/2"><tspan
            sodipodi:role="line"
            id="tspan3-4-5"
            style="stroke-width:0.8"
@@ -509,7 +510,10 @@
            y="89.074547"
            dy="0 1.5269914">Z<tspan
    style="font-size:4.23333px"
-   id="tspan10">0</tspan></tspan></text>
+   id="tspan10"
+   dy="1.3046942 -1.3496836">0<tspan
+   style="font-size:5.64444px"
+   id="tspan11">/2</tspan></tspan></tspan></text>
       <text
          xml:space="preserve"
          style="font-weight:300;font-size:3.50822px;line-height:1.15;font-family:Satoshi;-inkscape-font-specification:'Satoshi Light';text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.497229;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
@@ -566,7 +570,7 @@
          x="35.452621"
          y="-74.154015"
          id="text6-9-8"
-         inkscape:label="50 up"
+         inkscape:label="25"
          transform="rotate(90)"><tspan
            sodipodi:role="line"
            id="tspan6-8-3"
