@@ -1,0 +1,19 @@
+### Footprint positions - created on 2025-12-13T18:17:30+0100 ###
+### Printed by KiCad version 9.0.6
+## Unit = mm, Angle = deg.
+## Side : top
+# Ref     Val                 Package                                     PosX       PosY       Rot  Side
+J1        Conn_Coaxial_Small  SMA_Samtec_SMA-J-P-H-ST-EM1_EdgeMount   -14.3400     1.2700  180.0000  top
+J2        Conn_Coaxial_Small  SMA_Amphenol_901-144_Vertical            12.0000     5.0000    0.0000  top
+J3        Conn_Coaxial_Small  SMA_Amphenol_901-144_Vertical            12.0000    -5.0000    0.0000  top
+J4        Conn_Coaxial_Small  SMA_Samtec_SMA-J-P-H-ST-EM1_EdgeMount   -14.3400    37.3400  180.0000  top
+J5        Conn_Coaxial_Small  SMA_Amphenol_901-144_Vertical            12.0000    42.3400    0.0000  top
+J6        Conn_Coaxial_Small  SMA_Amphenol_901-144_Vertical            12.0000    32.3400    0.0000  top
+R1        16.67               R_0603_1608Metric                        -3.6200    37.3400    0.0000  top
+R2        16.67               R_0603_1608Metric                         2.3800    40.3400   45.0000  top
+R3        16.67               R_0603_1608Metric                         2.3800    34.3400  -45.0000  top
+T1        TC4-1T+             TC41T                                     0.0000     0.0000  -90.0000  top
+txt1      Balun               controlled_text                         -11.9500     8.5891    0.0000  top
+txt2      Balun               controlled_text                         -11.9500     8.5891    0.0000  top
+txt6      Splitter            controlled_text                         -11.9300    46.8800    0.0000  top
+## End
