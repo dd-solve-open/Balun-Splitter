@@ -13,7 +13,7 @@ data = np.loadtxt(f"{folder}{filename}")
 
 freq = data[:,0]
 S11 = S_param(data, 1,2)
-Zin = 50 * (1 + S11) / (1 - S11)
+Zin = 50 * (1+ S11) / (1 - S11)
 S11_dB = 20*np.log10(np.abs(S11))
 
 

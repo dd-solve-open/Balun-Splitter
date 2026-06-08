@@ -1,5 +1,5 @@
 /DD_Balun_Splitter-backups
-/Editing_Files/
+/Editing_Files
 /Project_editing_Files
 /DOC/dd_solve_labs.css
 /DOC/Documentation.md
@@ -8,5 +8,3 @@
 *.net
 *.pyc
 *.plt
-*.psd
-
