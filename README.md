@@ -1,7 +1,7 @@
 ## Splitter - Balun
 
 These boards are intended to be used with the [RF-Toolkit](https://github.com/dd-solve/RF-Toolkit) </br>
-to excite differential and common mode on the differential pairs.
+to excite differential and common mode on differential pairs.
 
 <img src="readme_images/readme_image.jpg" width="500" alt="Readme" />
 
@@ -41,13 +41,52 @@ This repository provides fabrication-ready outputs only:
 
 Editable KiCad source files are not included.
 
+## Disclaimer
+
+This project is provided "as is" without warranty of any kind, express or implied.
+
+The authors and contributors make no guarantees regarding the accuracy, reliability,
+performance, or suitability of the hardware design, measurements, simulations,
+or documentation for any particular application.
+
+This project is intended for educational, experimental, and research purposes in
+the fields of RF engineering, signal integrity, and high-speed PCB design.
+
+The user is responsible for:
+- verifying the design before manufacturing
+- ensuring compliance with applicable regulations and standards
+- evaluating electrical, thermal, and mechanical limitations
+- using appropriate safety procedures when operating test equipment
+
+Measurements and results presented in this repository depend on the specific test
+setup, calibration procedure, equipment, and environmental conditions. Results may
+differ when reproduced with different instruments or configurations.
+
+The authors are not liable for any direct, indirect, incidental, or consequential
+damages resulting from the use, modification, manufacture, or application of this
+project.
+
+By using this project, you acknowledge that you understand and accept these terms.
+
 ## License
 
-This project is licensed under the MIT License – see the [LICENSE](MIT_License.txt) file for details.
+This project is released as open hardware.
 
-The license applies to all KiCad schematic files, PCB layouts, and related
-documentation in this repository.
+### Hardware Design Files
 
-© 2025 D+D Solve Labs </br>
-Licensed under the MIT License
+The hardware design files, including PCB layouts, schematics, CAD files, fabrication files
+(Gerbers, drill files), and related hardware documentation are licensed under:
+
+**CERN Open Hardware Licence Version 2 - Permissive (CERN-OHL-P-2.0)**
+
+You are free to:
+- use and study the design
+- modify the design
+- manufacture hardware based on this design
+- distribute original or modified versions
+
+The licence terms apply to the hardware design documentation and associated design files.
+
+Full licence text:
+https://ohwr.org/cernohl
 
