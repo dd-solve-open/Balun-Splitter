@@ -1,7 +1,7 @@
 ## Splitter - Balun
 
-These boards are intended to be used with the [RF-Toolkit](https://github.com/dd-solve/RF-Toolkit) </br>
-to excite differential and common mode on differential pairs.
+These boards are designed to excite differential and common mode on differential pairs.
+For example in the [RF-Toolkit](https://github.com/dd-solve/RF-Toolkit) for measuring Zeven and Zodd.
 
 <img src="readme_images/readme_image.jpg" width="500" alt="Readme" />
 
@@ -26,9 +26,27 @@ accounting for the total manufacturing etching of 30 µm the compensated line wi
 
 The splitter is a resistive one, each branch has a resistance of Z<sub>0</sub>/3 + Z<sub>0</sub> of the line. 
 
+|Return Loss |  Output Return Loss  |
+|--------------|--------|
+|![Return-Loss-Splitter](readme_images/Splitter_RL.png)|![OutReturn-Loss-Splitter](readme_images/Splitter_OutRL.png)|
+
+|Insertion Loss |  Isolation  |
+|--------------|--------|
+|![Insertion-Loss-Splitter](readme_images/Splitter_IL.png)|![Isolation-Splitter](readme_images/Splitter_ISOL.png)|
+
+
+___
 ### Balun Design
 
-The used balun is a TC4-1T 1:4 (N²=4) with a bandwidth of 0.5 to 300 MHz. </br>
+The used balun is designed for a and a TC2-1T+, and a TC4-1T 1:4 (N²=4) with a bandwidth of 0.5 to 300 MHz</br>
+
+
+![Return-Loss](readme_images/Balun_RL.png)
+
+|Isertion Loss |  CMRR  |
+|--------------|--------|
+|![Insertion_Loss_TC2](readme_images/Balun_IL_TC2-1T.png)|![CMRR_TC2](readme_images/CMRR_TC2-1T.png)|
+|![Insertion_Loss_TC4](readme_images/Balun_IL_TC4-1T.png)|![CMRR_TC2](readme_images/CMRR_TC4-1T.png)|
 
 ## Design Files Provided
 
